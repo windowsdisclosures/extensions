@@ -15,7 +15,7 @@
       ]
     },
     "microsoft.visualstudio.slngen.tool": {
-      "version": "12.0.13",
+      "version": "13.0.4",
       "commands": [
         "slngen"
       ]
